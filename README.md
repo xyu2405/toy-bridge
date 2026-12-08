@@ -193,4 +193,3 @@ docker compose up -d
 
 项目来源和参考资料见 [docs/PROVENANCE.md](docs/PROVENANCE.md)，安全说明见 [SECURITY.md](SECURITY.md)。
 
-当前为私有测试版，暂未以开源许可证公开发布。
